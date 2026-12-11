@@ -90,7 +90,7 @@
     "jimp": "1.7.0",
     "oxfmt": "0.82.0",
     "tmp": "0.2.7",
-    "yargs": "18.2.0"
+    "yargs": "18.2.1"
   },
   "devDependencies": {
     "@types/chai": "5.2.3",
