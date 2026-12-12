@@ -125,7 +125,7 @@
     "babel-plugin-istanbul": "8.0.0",
     "chai": "6.3.0",
     "postcss-assets": "6.0.0",
-    "puppeteer": "25.19.0",
+    "puppeteer": "26.1.0",
     "rollup": "4.70.1",
     "rollup-plugin-analyzer": "4.0.0",
     "rollup-plugin-copy": "3.5.0",
