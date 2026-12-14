@@ -121,7 +121,7 @@
     "@rollup/plugin-json": "6.2.0",
     "@rollup/plugin-node-resolve": "16.1.0",
     "@rollup/plugin-terser": "1.1.0",
-    "@rollup/plugin-typescript": "12.3.1",
+    "@rollup/plugin-typescript": "12.4.0",
     "babel-plugin-istanbul": "8.0.0",
     "chai": "6.3.0",
     "postcss-assets": "6.0.0",
