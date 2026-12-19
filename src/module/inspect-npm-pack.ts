@@ -67,14 +67,24 @@ function runNpmPack(): PackageInfo[] {
     },
   });
 
-  const stdout = readFileSync(tmpFile, "utf-8")
-    // TODO: Why doesn't --ignore-scripts turn Husky off? It works in CLI.
-    .replace(/^([^[]*)\[\n/, "[");
+  const stdout = readFileSync(tmpFile, "utf-8");
 
   try {
-    return JSON.parse(stdout);
+    const npmPackData:
+      // npm v12+
+      | Record<string, PackageInfo[]>
+      // npm v11-
+      | PackageInfo[] = JSON.parse(stdout);
+    if (Array.isArray(npmPackData)) {
+      return npmPackData;
+    } else {
+      return Object.values(npmPackData).flat(1);
+    }
   } catch (error) {
-    logStderr({ error, stdout }, 'Failed to parse "npm pack" JSON output.');
+    logStderr(
+      { error, stdout, stdoutTail: stdout.slice(-200) },
+      'Failed to parse "npm pack" JSON output.',
+    );
   }
 }
 
