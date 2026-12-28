@@ -1,5 +1,0 @@
-{
-  "extension": ["js", "ts"],
-  "spec": ["./test/**/*.test.*"],
-  "watch-files": ["./src/**/*", "./test/**/*"]
-}
