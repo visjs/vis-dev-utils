@@ -3,11 +3,10 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { expect } from "chai";
 import * as cheerio from "cheerio";
 import type { Element } from "domhandler";
-import snapshot from "snap-shot-it";
 import { dirSync } from "tmp";
+import { describe, it } from "vitest";
 
 const executable = resolve(
   spawnSync("npm", ["root"]).stdout.toString().slice(0, -1),
@@ -75,27 +74,27 @@ function generate(options: {
 }
 
 describe("generate-examples-index", function (): void {
-  it("is executable built", function (): void {
+  it("is executable built", function ({ expect }): void {
     expect(
       existsSync(executable),
       "The built executable has to be present for any of the following tests to pass.",
-    ).to.be.true;
+    ).toBe(true);
   });
 
   describe("working examples", function (): void {
     const output = prepareWorkplace();
 
-    it("generate index", function (): void {
-      this.timeout(30 * 60 * 1000);
-
-      const ret = generate({ output, type: "okay" });
-      expect(
-        ret,
-        "The generate examples index executable should exit with zero status.",
-      )
-        .to.haveOwnProperty("status")
-        .that.equals(0);
-    });
+    it(
+      "generate index",
+      function ({ expect }): void {
+        const ret = generate({ output, type: "okay" });
+        expect(
+          ret,
+          "The generate examples index executable should exit with zero status.",
+        ).toHaveProperty("status", 0);
+      },
+      30 * 60 * 1000,
+    );
 
     describe("verify index", function (): void {
       let $index: cheerio.CheerioAPI;
@@ -104,76 +103,87 @@ describe("generate-examples-index", function (): void {
         return $index(".example-link").eq(n);
       }
 
-      it("valid HTML", function (): void {
+      it("valid HTML", function ({ expect }): void {
         $index = cheerio.load(
           readFileSync(join(output.index, "index.html"), "utf-8"),
         );
+
+        expect(
+          $index("html").length,
+          "The generated index should contain exactly one <html> element.",
+        ).toBe(1);
+        expect(
+          $index("body").length,
+          "The generated index should contain exactly one <body> element.",
+        ).toBe(1);
       });
 
-      it("title", function (): void {
-        expect($index("title").text()).to.equal(title);
+      it("title", function ({ expect }): void {
+        expect($index("title").text()).toBe(title);
       });
 
-      it("links", function (): void {
+      it("links", function ({ expect }): void {
         expect(
           $index(".example-link").length,
           `There should be ${nmExamples} links to examples.`,
-        ).to.equal(nmExamples);
+        ).toBe(nmExamples);
       });
 
       describe("files", function (): void {
-        it("JSFiddles", async function (): Promise<void> {
+        it("JSFiddles", async function ({ expect }): Promise<void> {
           expect(
             await (
               await import("globby")
             ).globby(join(output.pages, "jsfiddle.*.html")),
             `There should be ${nmExamples} JSFiddle opener files.`,
-          ).have.lengthOf(nmExamples);
+          ).toHaveLength(nmExamples);
         });
 
-        it("CodePens", async function (): Promise<void> {
+        it("CodePens", async function ({ expect }): Promise<void> {
           expect(
             await (
               await import("globby")
             ).globby(join(output.pages, "codepen.*.html")),
             `There should be ${nmExamples} CodePen opener files.`,
-          ).have.lengthOf(nmExamples);
+          ).toHaveLength(nmExamples);
         });
 
-        it("screenshots", async function (): Promise<void> {
+        it("screenshots", async function ({ expect }): Promise<void> {
           expect(
             await (await import("globby")).globby(join(output.assets, "*.png")),
             `There should be ${nmExamples} screenshots.`,
-          ).have.lengthOf(nmExamples);
+          ).toHaveLength(nmExamples);
         });
       });
 
-      for (const i of Array.from({ length: nmExamples })
-        .fill(null)
-        .map((_value, i): number => i)) {
-        describe(`example ${i + 1}`, function (): void {
-          it("thumbnail", function (): void {
-            expect(
-              getNthExample(i).find(".example-image img").length,
-              "There should be a screenshot of this example.",
-            ).to.equal(1);
-          });
+      describe.for(
+        Array.from({ length: nmExamples })
+          .fill(null)
+          .map((_value, i): number => i + 1),
+      )("example %i", function (n): void {
+        const index = n - 1;
 
-          it("JSFiddle", function (): void {
-            expect(
-              getNthExample(i).find(".icon.jsfiddle").length,
-              "There should be exactly 1 JSFiddle icon.",
-            ).to.equal(1);
-          });
-
-          it("CodePen", function (): void {
-            expect(
-              getNthExample(i).find(".icon.codepen").length,
-              "There should be exactly 1 CodePen icon.",
-            ).to.equal(1);
-          });
+        it("thumbnail", function ({ expect }): void {
+          expect(
+            getNthExample(index).find(".example-image img").length,
+            "There should be a screenshot of this example.",
+          ).toBe(1);
         });
-      }
+
+        it("JSFiddle", function ({ expect }): void {
+          expect(
+            getNthExample(index).find(".icon.jsfiddle").length,
+            "There should be exactly 1 JSFiddle icon.",
+          ).toBe(1);
+        });
+
+        it("CodePen", function ({ expect }): void {
+          expect(
+            getNthExample(index).find(".icon.codepen").length,
+            "There should be exactly 1 CodePen icon.",
+          ).toBe(1);
+        });
+      });
     });
   });
 
@@ -190,9 +200,7 @@ describe("generate-examples-index", function (): void {
       it(
         (threshold == null ? "default" : threshold + " %") +
           " threshold, 1 broken, 6 okay",
-        function (): void {
-          this.timeout(90 * 60 * 1000);
-
+        function ({ expect }): void {
           const ret = generate({ output, type: "broken", threshold });
 
           expect(
@@ -200,55 +208,58 @@ describe("generate-examples-index", function (): void {
             `Exit code ${code} should be returned when verification ${
               code === 0 ? "succeeds" : "fails"
             }.`,
-          )
-            .to.haveOwnProperty("status")
-            .that.equals(code);
+          ).toHaveProperty("status", code);
         },
+        90 * 60 * 1000,
       );
     });
   });
 
   describe("snapshots", function (): void {
-    for (const format of ["html", "md"] as const) {
-      for (const type of ["okay", "broken"] as const) {
-        describe(`${type} ${format}`, function (): void {
-          const output = prepareWorkplace();
+    describe.for(
+      (["html", "md"] as const).flatMap((format) =>
+        (["okay", "broken"] as const).map((type) => ({ format, type })),
+      ),
+    )("$type $format", function ({ format, type }): void {
+      const output = prepareWorkplace();
 
-          it("generate", function (): void {
-            this.timeout(30 * 60 * 1000);
+      it(
+        "generate",
+        function ({ expect }): void {
+          const ret = generate({ output, format, type });
 
-            generate({ output, format, type });
-          });
+          expect(
+            ret,
+            "The generate examples index executable should exit with the expected status.",
+          ).toHaveProperty("status", type === "okay" ? 0 : 3);
+        },
+        30 * 60 * 1000,
+      );
 
-          it("directory structure", async function (): Promise<void> {
-            snapshot(
-              (
-                await (
-                  await import("globby")
-                ).globby("**/*", { cwd: output.dir })
-              ).toSorted(),
-            );
-          });
+      it("directory structure", async function ({ expect }): Promise<void> {
+        expect(
+          (
+            await (await import("globby")).globby("**/*", { cwd: output.dir })
+          ).toSorted(),
+        ).toMatchSnapshot();
+      });
 
-          it("file contents", async function (): Promise<void> {
-            for (const relativePath of await (
-              await import("globby")
-            ).globby(
-              [
-                "**/*",
-                // Exclude images, test only text files.
-                "!**/*.png",
-              ],
-              { cwd: output.dir },
-            )) {
-              snapshot(
-                `${this.test!.fullTitle()} ${relativePath}`,
-                readFileSync(join(output.dir, relativePath), "utf-8"),
-              );
-            }
-          });
-        });
-      }
-    }
+      it("file contents", async function ({ expect }): Promise<void> {
+        for (const relativePath of await (
+          await import("globby")
+        ).globby(
+          [
+            "**/*",
+            // Exclude images, test only text files.
+            "!**/*.png",
+          ],
+          { cwd: output.dir },
+        )) {
+          expect(
+            readFileSync(join(output.dir, relativePath), "utf-8"),
+          ).toMatchSnapshot(relativePath);
+        }
+      });
+    });
   });
 });

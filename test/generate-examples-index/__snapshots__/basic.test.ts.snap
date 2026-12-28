@@ -1,4 +1,7 @@
-exports['generate-examples-index snapshots broken html directory structure 1'] = [
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`generate-examples-index > snapshots > broken html > directory structure 1`] = `
+Array [
   "generated/assets/screenshot.248d7f41de7fdfb2cf98a5166091880206303d7de95206a633febccfb160312a.png",
   "generated/assets/screenshot.4a2be818c434192dcd979c48d005b9ce1f5c344172879ce74f089ded9ba73ee8.png",
   "generated/assets/screenshot.631be0eb8f62d73631de6dc9665e0983967801edf6a40ad1a606e7af7db51408.png",
@@ -21,11 +24,12 @@ exports['generate-examples-index snapshots broken html directory structure 1'] =
   "generated/pages/jsfiddle.6c6f4def462afd75f12d6ca16c68e0f3ff9d870e3f0651003164e6818d8c80ea.html",
   "generated/pages/jsfiddle.946f6b5fd67bf38756b1114c39ae297bcd2e4f2d718bb5bf1f320cf8519fc7dd.html",
   "generated/pages/jsfiddle.977e40cbcc05f3e2579d0da80075e04aa5eff2b9e162a455085985fb4878cd45.html",
-  "generated/pages/jsfiddle.cdf47a2c74f286989abeac84a461c6833a94ed4d482a177fad88417166ab320e.html"
+  "generated/pages/jsfiddle.cdf47a2c74f286989abeac84a461c6833a94ed4d482a177fad88417166ab320e.html",
 ]
+`;
 
-exports['generate-examples-index snapshots broken html file contents generated/index/examples.css'] = `
-.examples-root {
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/index/examples.css 1`] = `
+".examples-root {
   margin: 50px auto 200px;
   min-width: calc(200px + 2em);
   width: calc(100vw - 200px);
@@ -95,11 +99,11 @@ exports['generate-examples-index snapshots broken html file contents generated/i
   background-size: contain;
   background-image: url("data:image/svg+xml,%3C%3Fxml version='1.0' encoding='UTF-8'%3F%3E%3C!DOCTYPE svg PUBLIC '-//W3C//DTD SVG 1.1//EN' 'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3E%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' version='1.1' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%232b7ce9' d='M15.09,12L12,14.08V14.09L8.91,12L12,9.92V9.92L15.09,12M12,2C11.84,2 11.68,2.06 11.53,2.15L2.5,8.11C2.27,8.22 2.09,8.43 2,8.67V14.92C2,15.33 2,15.33 2.15,15.53L11.53,21.86C11.67,21.96 11.84,22 12,22C12.16,22 12.33,21.95 12.47,21.85L21.85,15.5C22,15.33 22,15.33 22,14.92V8.67C21.91,8.42 21.73,8.22 21.5,8.1L12.47,2.15C12.32,2.05 12.16,2 12,2M16.58,13L19.59,15.04L12.83,19.6V15.53L16.58,13M19.69,8.9L16.58,11L12.83,8.47V4.38L19.69,8.9M20.33,10.47V13.53L18.07,12L20.33,10.47M7.42,13L11.17,15.54V19.6L4.41,15.04L7.42,13M4.31,8.9L11.17,4.39V8.5L7.42,11L4.31,8.9M3.67,10.5L5.93,12L3.67,13.54V10.5Z' /%3E%3C/svg%3E");
 }
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken html file contents generated/index/index.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/index/index.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test Examples</title>
@@ -278,35 +282,11 @@ exports['generate-examples-index snapshots broken html file contents generated/i
     </div>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken html file contents generated/pages/codepen.248d7f41de7fdfb2cf98a5166091880206303d7de95206a633febccfb160312a.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Number 2</title>
-  </head>
-  <body>
-    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
-      <input
-        type="hidden"
-        name="data"
-        value='{"css":"","css_external":"","html":"<div id=\\"test-element-number-2\\">Number 2</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/dist/test.min.js","title":"Test | Number 2"}'
-      />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots broken html file contents generated/pages/codepen.4a2be818c434192dcd979c48d005b9ce1f5c344172879ce74f089ded9ba73ee8.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/codepen.4a2be818c434192dcd979c48d005b9ce1f5c344172879ce74f089ded9ba73ee8.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Number 1</title>
@@ -326,35 +306,11 @@ exports['generate-examples-index snapshots broken html file contents generated/p
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken html file contents generated/pages/codepen.631be0eb8f62d73631de6dc9665e0983967801edf6a40ad1a606e7af7db51408.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Subdir | Number 4</title>
-  </head>
-  <body>
-    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
-      <input
-        type="hidden"
-        name="data"
-        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Number 4</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/examples/dist/test.min.js","title":"Test | Subdir | Number 4"}'
-      />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots broken html file contents generated/pages/codepen.6c6f4def462afd75f12d6ca16c68e0f3ff9d870e3f0651003164e6818d8c80ea.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/codepen.6c6f4def462afd75f12d6ca16c68e0f3ff9d870e3f0651003164e6818d8c80ea.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Confirm</title>
@@ -374,11 +330,59 @@ exports['generate-examples-index snapshots broken html file contents generated/p
     </script>
   </body>
 </html>
+"
+`;
 
-`
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/codepen.248d7f41de7fdfb2cf98a5166091880206303d7de95206a633febccfb160312a.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Number 2</title>
+  </head>
+  <body>
+    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
+      <input
+        type="hidden"
+        name="data"
+        value='{"css":"","css_external":"","html":"<div id=\\"test-element-number-2\\">Number 2</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/dist/test.min.js","title":"Test | Number 2"}'
+      />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
+    </form>
 
-exports['generate-examples-index snapshots broken html file contents generated/pages/codepen.946f6b5fd67bf38756b1114c39ae297bcd2e4f2d718bb5bf1f320cf8519fc7dd.html'] = `
-<html>
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/codepen.631be0eb8f62d73631de6dc9665e0983967801edf6a40ad1a606e7af7db51408.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Subdir | Number 4</title>
+  </head>
+  <body>
+    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
+      <input
+        type="hidden"
+        name="data"
+        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Number 4</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/examples/dist/test.min.js","title":"Test | Subdir | Number 4"}'
+      />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/codepen.946f6b5fd67bf38756b1114c39ae297bcd2e4f2d718bb5bf1f320cf8519fc7dd.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Subdir | Number 3</title>
@@ -398,11 +402,11 @@ exports['generate-examples-index snapshots broken html file contents generated/p
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken html file contents generated/pages/codepen.977e40cbcc05f3e2579d0da80075e04aa5eff2b9e162a455085985fb4878cd45.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/codepen.977e40cbcc05f3e2579d0da80075e04aa5eff2b9e162a455085985fb4878cd45.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Alert</title>
@@ -422,11 +426,11 @@ exports['generate-examples-index snapshots broken html file contents generated/p
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken html file contents generated/pages/codepen.cdf47a2c74f286989abeac84a461c6833a94ed4d482a177fad88417166ab320e.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/codepen.cdf47a2c74f286989abeac84a461c6833a94ed4d482a177fad88417166ab320e.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Broken</title>
@@ -446,55 +450,11 @@ exports['generate-examples-index snapshots broken html file contents generated/p
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken html file contents generated/pages/jsfiddle.248d7f41de7fdfb2cf98a5166091880206303d7de95206a633febccfb160312a.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Number 2</title>
-  </head>
-  <body>
-    <form
-      id="form"
-      action="https://jsfiddle.net/api/post/library/pure/"
-      method="post"
-      target="_self"
-    >
-      <input type="hidden" name="css" value="" />
-      <input
-        type="hidden"
-        name="html"
-        value='<div id="test-element-number-2">Number 2</div>
-'
-      />
-      <input
-        type="hidden"
-        name="js"
-        value='console.log("This is just a test.");
-'
-      />
-      <input
-        type="hidden"
-        name="resources"
-        value="https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/dist/test.min.js"
-      />
-      <input type="hidden" name="title" value="Test | Number 2" />
-      <input type="hidden" name="wrap" value="b" />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots broken html file contents generated/pages/jsfiddle.4a2be818c434192dcd979c48d005b9ce1f5c344172879ce74f089ded9ba73ee8.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/jsfiddle.4a2be818c434192dcd979c48d005b9ce1f5c344172879ce74f089ded9ba73ee8.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Number 1</title>
@@ -534,55 +494,11 @@ exports['generate-examples-index snapshots broken html file contents generated/p
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken html file contents generated/pages/jsfiddle.631be0eb8f62d73631de6dc9665e0983967801edf6a40ad1a606e7af7db51408.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Subdir | Number 4</title>
-  </head>
-  <body>
-    <form
-      id="form"
-      action="https://jsfiddle.net/api/post/library/pure/"
-      method="post"
-      target="_self"
-    >
-      <input type="hidden" name="css" value="" />
-      <input
-        type="hidden"
-        name="html"
-        value='<div id="test-element">Number 4</div>
-'
-      />
-      <input
-        type="hidden"
-        name="js"
-        value='console.log("This is just a test.");
-'
-      />
-      <input
-        type="hidden"
-        name="resources"
-        value="https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/examples/dist/test.min.js"
-      />
-      <input type="hidden" name="title" value="Test | Subdir | Number 4" />
-      <input type="hidden" name="wrap" value="b" />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots broken html file contents generated/pages/jsfiddle.6c6f4def462afd75f12d6ca16c68e0f3ff9d870e3f0651003164e6818d8c80ea.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/jsfiddle.6c6f4def462afd75f12d6ca16c68e0f3ff9d870e3f0651003164e6818d8c80ea.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Confirm</title>
@@ -622,11 +538,99 @@ exports['generate-examples-index snapshots broken html file contents generated/p
     </script>
   </body>
 </html>
+"
+`;
 
-`
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/jsfiddle.248d7f41de7fdfb2cf98a5166091880206303d7de95206a633febccfb160312a.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Number 2</title>
+  </head>
+  <body>
+    <form
+      id="form"
+      action="https://jsfiddle.net/api/post/library/pure/"
+      method="post"
+      target="_self"
+    >
+      <input type="hidden" name="css" value="" />
+      <input
+        type="hidden"
+        name="html"
+        value='<div id="test-element-number-2">Number 2</div>
+'
+      />
+      <input
+        type="hidden"
+        name="js"
+        value='console.log("This is just a test.");
+'
+      />
+      <input
+        type="hidden"
+        name="resources"
+        value="https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/dist/test.min.js"
+      />
+      <input type="hidden" name="title" value="Test | Number 2" />
+      <input type="hidden" name="wrap" value="b" />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
+    </form>
 
-exports['generate-examples-index snapshots broken html file contents generated/pages/jsfiddle.946f6b5fd67bf38756b1114c39ae297bcd2e4f2d718bb5bf1f320cf8519fc7dd.html'] = `
-<html>
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/jsfiddle.631be0eb8f62d73631de6dc9665e0983967801edf6a40ad1a606e7af7db51408.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Subdir | Number 4</title>
+  </head>
+  <body>
+    <form
+      id="form"
+      action="https://jsfiddle.net/api/post/library/pure/"
+      method="post"
+      target="_self"
+    >
+      <input type="hidden" name="css" value="" />
+      <input
+        type="hidden"
+        name="html"
+        value='<div id="test-element">Number 4</div>
+'
+      />
+      <input
+        type="hidden"
+        name="js"
+        value='console.log("This is just a test.");
+'
+      />
+      <input
+        type="hidden"
+        name="resources"
+        value="https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/examples/dist/test.min.js"
+      />
+      <input type="hidden" name="title" value="Test | Subdir | Number 4" />
+      <input type="hidden" name="wrap" value="b" />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/jsfiddle.946f6b5fd67bf38756b1114c39ae297bcd2e4f2d718bb5bf1f320cf8519fc7dd.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Subdir | Number 3</title>
@@ -666,11 +670,11 @@ exports['generate-examples-index snapshots broken html file contents generated/p
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken html file contents generated/pages/jsfiddle.977e40cbcc05f3e2579d0da80075e04aa5eff2b9e162a455085985fb4878cd45.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/jsfiddle.977e40cbcc05f3e2579d0da80075e04aa5eff2b9e162a455085985fb4878cd45.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Alert</title>
@@ -710,11 +714,11 @@ exports['generate-examples-index snapshots broken html file contents generated/p
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken html file contents generated/pages/jsfiddle.cdf47a2c74f286989abeac84a461c6833a94ed4d482a177fad88417166ab320e.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken html > file contents > generated/pages/jsfiddle.cdf47a2c74f286989abeac84a461c6833a94ed4d482a177fad88417166ab320e.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Broken</title>
@@ -745,10 +749,11 @@ exports['generate-examples-index snapshots broken html file contents generated/p
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken md directory structure 1'] = [
+exports[`generate-examples-index > snapshots > broken md > directory structure 1`] = `
+Array [
   "generated/assets/screenshot.248d7f41de7fdfb2cf98a5166091880206303d7de95206a633febccfb160312a.png",
   "generated/assets/screenshot.4a2be818c434192dcd979c48d005b9ce1f5c344172879ce74f089ded9ba73ee8.png",
   "generated/assets/screenshot.631be0eb8f62d73631de6dc9665e0983967801edf6a40ad1a606e7af7db51408.png",
@@ -772,19 +777,20 @@ exports['generate-examples-index snapshots broken md directory structure 1'] = [
   "generated/pages/jsfiddle.6c6f4def462afd75f12d6ca16c68e0f3ff9d870e3f0651003164e6818d8c80ea.html",
   "generated/pages/jsfiddle.946f6b5fd67bf38756b1114c39ae297bcd2e4f2d718bb5bf1f320cf8519fc7dd.html",
   "generated/pages/jsfiddle.977e40cbcc05f3e2579d0da80075e04aa5eff2b9e162a455085985fb4878cd45.html",
-  "generated/pages/jsfiddle.cdf47a2c74f286989abeac84a461c6833a94ed4d482a177fad88417166ab320e.html"
+  "generated/pages/jsfiddle.cdf47a2c74f286989abeac84a461c6833a94ed4d482a177fad88417166ab320e.html",
 ]
+`;
 
-exports['generate-examples-index snapshots broken md file contents generated/index/README.md'] = `
-# Examples
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/index/README.md 1`] = `
+"# Examples
 
 - [Test](./test.md)
 - [Subdir](./test.subdir.md)
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/index/test.md'] = `
-# Test
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/index/test.md 1`] = `
+"# Test
 
 ## Alert
 
@@ -815,11 +821,11 @@ exports['generate-examples-index snapshots broken md file contents generated/ind
 [![Number 2](./../assets/screenshot.248d7f41de7fdfb2cf98a5166091880206303d7de95206a633febccfb160312a.png)](https://visjs.github.io/vis-test/examples/examples/example-2.html)
 
 [Open](https://visjs.github.io/vis-test/examples/examples/example-2.html) | [JSFiddle](https://visjs.github.io/vis-test/public/examples/pages/jsfiddle.248d7f41de7fdfb2cf98a5166091880206303d7de95206a633febccfb160312a.html) | [CodePen](https://visjs.github.io/vis-test/public/examples/pages/codepen.248d7f41de7fdfb2cf98a5166091880206303d7de95206a633febccfb160312a.html)
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/index/test.subdir.md'] = `
-# Subdir
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/index/test.subdir.md 1`] = `
+"# Subdir
 
 ## Number 3
 
@@ -832,35 +838,11 @@ exports['generate-examples-index snapshots broken md file contents generated/ind
 [![Number 4](./../assets/screenshot.631be0eb8f62d73631de6dc9665e0983967801edf6a40ad1a606e7af7db51408.png)](https://visjs.github.io/vis-test/examples/examples/subdir/example-4.html)
 
 [Open](https://visjs.github.io/vis-test/examples/examples/subdir/example-4.html) | [JSFiddle](https://visjs.github.io/vis-test/public/examples/pages/jsfiddle.631be0eb8f62d73631de6dc9665e0983967801edf6a40ad1a606e7af7db51408.html) | [CodePen](https://visjs.github.io/vis-test/public/examples/pages/codepen.631be0eb8f62d73631de6dc9665e0983967801edf6a40ad1a606e7af7db51408.html)
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/pages/codepen.248d7f41de7fdfb2cf98a5166091880206303d7de95206a633febccfb160312a.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Number 2</title>
-  </head>
-  <body>
-    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
-      <input
-        type="hidden"
-        name="data"
-        value='{"css":"","css_external":"","html":"<div id=\\"test-element-number-2\\">Number 2</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/dist/test.min.js","title":"Test | Number 2"}'
-      />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/pages/codepen.4a2be818c434192dcd979c48d005b9ce1f5c344172879ce74f089ded9ba73ee8.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/codepen.4a2be818c434192dcd979c48d005b9ce1f5c344172879ce74f089ded9ba73ee8.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Number 1</title>
@@ -880,35 +862,11 @@ exports['generate-examples-index snapshots broken md file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/pages/codepen.631be0eb8f62d73631de6dc9665e0983967801edf6a40ad1a606e7af7db51408.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Subdir | Number 4</title>
-  </head>
-  <body>
-    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
-      <input
-        type="hidden"
-        name="data"
-        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Number 4</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/examples/dist/test.min.js","title":"Test | Subdir | Number 4"}'
-      />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/pages/codepen.6c6f4def462afd75f12d6ca16c68e0f3ff9d870e3f0651003164e6818d8c80ea.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/codepen.6c6f4def462afd75f12d6ca16c68e0f3ff9d870e3f0651003164e6818d8c80ea.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Confirm</title>
@@ -928,11 +886,59 @@ exports['generate-examples-index snapshots broken md file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/codepen.248d7f41de7fdfb2cf98a5166091880206303d7de95206a633febccfb160312a.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Number 2</title>
+  </head>
+  <body>
+    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
+      <input
+        type="hidden"
+        name="data"
+        value='{"css":"","css_external":"","html":"<div id=\\"test-element-number-2\\">Number 2</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/dist/test.min.js","title":"Test | Number 2"}'
+      />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
+    </form>
 
-exports['generate-examples-index snapshots broken md file contents generated/pages/codepen.946f6b5fd67bf38756b1114c39ae297bcd2e4f2d718bb5bf1f320cf8519fc7dd.html'] = `
-<html>
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/codepen.631be0eb8f62d73631de6dc9665e0983967801edf6a40ad1a606e7af7db51408.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Subdir | Number 4</title>
+  </head>
+  <body>
+    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
+      <input
+        type="hidden"
+        name="data"
+        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Number 4</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/examples/dist/test.min.js","title":"Test | Subdir | Number 4"}'
+      />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/codepen.946f6b5fd67bf38756b1114c39ae297bcd2e4f2d718bb5bf1f320cf8519fc7dd.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Subdir | Number 3</title>
@@ -952,11 +958,11 @@ exports['generate-examples-index snapshots broken md file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/pages/codepen.977e40cbcc05f3e2579d0da80075e04aa5eff2b9e162a455085985fb4878cd45.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/codepen.977e40cbcc05f3e2579d0da80075e04aa5eff2b9e162a455085985fb4878cd45.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Alert</title>
@@ -976,11 +982,11 @@ exports['generate-examples-index snapshots broken md file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/pages/codepen.cdf47a2c74f286989abeac84a461c6833a94ed4d482a177fad88417166ab320e.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/codepen.cdf47a2c74f286989abeac84a461c6833a94ed4d482a177fad88417166ab320e.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Broken</title>
@@ -1000,55 +1006,11 @@ exports['generate-examples-index snapshots broken md file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/pages/jsfiddle.248d7f41de7fdfb2cf98a5166091880206303d7de95206a633febccfb160312a.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Number 2</title>
-  </head>
-  <body>
-    <form
-      id="form"
-      action="https://jsfiddle.net/api/post/library/pure/"
-      method="post"
-      target="_self"
-    >
-      <input type="hidden" name="css" value="" />
-      <input
-        type="hidden"
-        name="html"
-        value='<div id="test-element-number-2">Number 2</div>
-'
-      />
-      <input
-        type="hidden"
-        name="js"
-        value='console.log("This is just a test.");
-'
-      />
-      <input
-        type="hidden"
-        name="resources"
-        value="https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/dist/test.min.js"
-      />
-      <input type="hidden" name="title" value="Test | Number 2" />
-      <input type="hidden" name="wrap" value="b" />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/pages/jsfiddle.4a2be818c434192dcd979c48d005b9ce1f5c344172879ce74f089ded9ba73ee8.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/jsfiddle.4a2be818c434192dcd979c48d005b9ce1f5c344172879ce74f089ded9ba73ee8.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Number 1</title>
@@ -1088,55 +1050,11 @@ exports['generate-examples-index snapshots broken md file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/pages/jsfiddle.631be0eb8f62d73631de6dc9665e0983967801edf6a40ad1a606e7af7db51408.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Subdir | Number 4</title>
-  </head>
-  <body>
-    <form
-      id="form"
-      action="https://jsfiddle.net/api/post/library/pure/"
-      method="post"
-      target="_self"
-    >
-      <input type="hidden" name="css" value="" />
-      <input
-        type="hidden"
-        name="html"
-        value='<div id="test-element">Number 4</div>
-'
-      />
-      <input
-        type="hidden"
-        name="js"
-        value='console.log("This is just a test.");
-'
-      />
-      <input
-        type="hidden"
-        name="resources"
-        value="https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/examples/dist/test.min.js"
-      />
-      <input type="hidden" name="title" value="Test | Subdir | Number 4" />
-      <input type="hidden" name="wrap" value="b" />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/pages/jsfiddle.6c6f4def462afd75f12d6ca16c68e0f3ff9d870e3f0651003164e6818d8c80ea.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/jsfiddle.6c6f4def462afd75f12d6ca16c68e0f3ff9d870e3f0651003164e6818d8c80ea.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Confirm</title>
@@ -1176,11 +1094,99 @@ exports['generate-examples-index snapshots broken md file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/jsfiddle.248d7f41de7fdfb2cf98a5166091880206303d7de95206a633febccfb160312a.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Number 2</title>
+  </head>
+  <body>
+    <form
+      id="form"
+      action="https://jsfiddle.net/api/post/library/pure/"
+      method="post"
+      target="_self"
+    >
+      <input type="hidden" name="css" value="" />
+      <input
+        type="hidden"
+        name="html"
+        value='<div id="test-element-number-2">Number 2</div>
+'
+      />
+      <input
+        type="hidden"
+        name="js"
+        value='console.log("This is just a test.");
+'
+      />
+      <input
+        type="hidden"
+        name="resources"
+        value="https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/dist/test.min.js"
+      />
+      <input type="hidden" name="title" value="Test | Number 2" />
+      <input type="hidden" name="wrap" value="b" />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
+    </form>
 
-exports['generate-examples-index snapshots broken md file contents generated/pages/jsfiddle.946f6b5fd67bf38756b1114c39ae297bcd2e4f2d718bb5bf1f320cf8519fc7dd.html'] = `
-<html>
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/jsfiddle.631be0eb8f62d73631de6dc9665e0983967801edf6a40ad1a606e7af7db51408.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Subdir | Number 4</title>
+  </head>
+  <body>
+    <form
+      id="form"
+      action="https://jsfiddle.net/api/post/library/pure/"
+      method="post"
+      target="_self"
+    >
+      <input type="hidden" name="css" value="" />
+      <input
+        type="hidden"
+        name="html"
+        value='<div id="test-element">Number 4</div>
+'
+      />
+      <input
+        type="hidden"
+        name="js"
+        value='console.log("This is just a test.");
+'
+      />
+      <input
+        type="hidden"
+        name="resources"
+        value="https://visjs.github.io/vis-test/test/generate-examples-index/broken-examples/examples/dist/test.min.js"
+      />
+      <input type="hidden" name="title" value="Test | Subdir | Number 4" />
+      <input type="hidden" name="wrap" value="b" />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/jsfiddle.946f6b5fd67bf38756b1114c39ae297bcd2e4f2d718bb5bf1f320cf8519fc7dd.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Subdir | Number 3</title>
@@ -1220,11 +1226,11 @@ exports['generate-examples-index snapshots broken md file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/pages/jsfiddle.977e40cbcc05f3e2579d0da80075e04aa5eff2b9e162a455085985fb4878cd45.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/jsfiddle.977e40cbcc05f3e2579d0da80075e04aa5eff2b9e162a455085985fb4878cd45.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Alert</title>
@@ -1264,11 +1270,11 @@ exports['generate-examples-index snapshots broken md file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots broken md file contents generated/pages/jsfiddle.cdf47a2c74f286989abeac84a461c6833a94ed4d482a177fad88417166ab320e.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > broken md > file contents > generated/pages/jsfiddle.cdf47a2c74f286989abeac84a461c6833a94ed4d482a177fad88417166ab320e.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Broken</title>
@@ -1299,10 +1305,11 @@ exports['generate-examples-index snapshots broken md file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots okay html directory structure 1'] = [
+exports[`generate-examples-index > snapshots > okay html > directory structure 1`] = `
+Array [
   "generated/assets/screenshot.07dde432d65aac1c6ed28baee30fbf677b6fc178ded3709cbfed0e66e749a2fb.png",
   "generated/assets/screenshot.1481a4d604def5bfc7db037889136e19237b47eba21e16222089a2819d482e28.png",
   "generated/assets/screenshot.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.png",
@@ -1322,11 +1329,12 @@ exports['generate-examples-index snapshots okay html directory structure 1'] = [
   "generated/pages/jsfiddle.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.html",
   "generated/pages/jsfiddle.38d8429ea43b423f1962b63496146c9de2ace96bc48d5d6e9563370e3df91864.html",
   "generated/pages/jsfiddle.57b93d087ed9a4e8c088c143e80af3520be2f7c215fd2c3f50bbebd3fb27265d.html",
-  "generated/pages/jsfiddle.7ed970de35c20e44b8e4c467d83ddab0eb8348306c88aa343c4df3e9264540a2.html"
+  "generated/pages/jsfiddle.7ed970de35c20e44b8e4c467d83ddab0eb8348306c88aa343c4df3e9264540a2.html",
 ]
+`;
 
-exports['generate-examples-index snapshots okay html file contents generated/index/examples.css'] = `
-.examples-root {
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/index/examples.css 1`] = `
+".examples-root {
   margin: 50px auto 200px;
   min-width: calc(200px + 2em);
   width: calc(100vw - 200px);
@@ -1396,11 +1404,11 @@ exports['generate-examples-index snapshots okay html file contents generated/ind
   background-size: contain;
   background-image: url("data:image/svg+xml,%3C%3Fxml version='1.0' encoding='UTF-8'%3F%3E%3C!DOCTYPE svg PUBLIC '-//W3C//DTD SVG 1.1//EN' 'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3E%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' version='1.1' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%232b7ce9' d='M15.09,12L12,14.08V14.09L8.91,12L12,9.92V9.92L15.09,12M12,2C11.84,2 11.68,2.06 11.53,2.15L2.5,8.11C2.27,8.22 2.09,8.43 2,8.67V14.92C2,15.33 2,15.33 2.15,15.53L11.53,21.86C11.67,21.96 11.84,22 12,22C12.16,22 12.33,21.95 12.47,21.85L21.85,15.5C22,15.33 22,15.33 22,14.92V8.67C21.91,8.42 21.73,8.22 21.5,8.1L12.47,2.15C12.32,2.05 12.16,2 12,2M16.58,13L19.59,15.04L12.83,19.6V15.53L16.58,13M19.69,8.9L16.58,11L12.83,8.47V4.38L19.69,8.9M20.33,10.47V13.53L18.07,12L20.33,10.47M7.42,13L11.17,15.54V19.6L4.41,15.04L7.42,13M4.31,8.9L11.17,4.39V8.5L7.42,11L4.31,8.9M3.67,10.5L5.93,12L3.67,13.54V10.5Z' /%3E%3C/svg%3E");
 }
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots okay html file contents generated/index/index.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/index/index.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test Examples</title>
@@ -1547,11 +1555,11 @@ exports['generate-examples-index snapshots okay html file contents generated/ind
     </div>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots okay html file contents generated/pages/codepen.07dde432d65aac1c6ed28baee30fbf677b6fc178ded3709cbfed0e66e749a2fb.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/pages/codepen.07dde432d65aac1c6ed28baee30fbf677b6fc178ded3709cbfed0e66e749a2fb.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Number 2</title>
@@ -1571,107 +1579,11 @@ exports['generate-examples-index snapshots okay html file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots okay html file contents generated/pages/codepen.1481a4d604def5bfc7db037889136e19237b47eba21e16222089a2819d482e28.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Alert</title>
-  </head>
-  <body>
-    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
-      <input
-        type="hidden"
-        name="data"
-        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Alert</div>\\n","js":"alert(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js","title":"Test | Alert"}'
-      />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay html file contents generated/pages/codepen.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Subdir | Number 4</title>
-  </head>
-  <body>
-    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
-      <input
-        type="hidden"
-        name="data"
-        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Number 4</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js","title":"Test | Subdir | Number 4"}'
-      />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay html file contents generated/pages/codepen.38d8429ea43b423f1962b63496146c9de2ace96bc48d5d6e9563370e3df91864.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Confirm</title>
-  </head>
-  <body>
-    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
-      <input
-        type="hidden"
-        name="data"
-        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Confirm</div>\\n","js":"Confirm(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js","title":"Test | Confirm"}'
-      />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay html file contents generated/pages/codepen.57b93d087ed9a4e8c088c143e80af3520be2f7c215fd2c3f50bbebd3fb27265d.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Subdir | Number 3</title>
-  </head>
-  <body>
-    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
-      <input
-        type="hidden"
-        name="data"
-        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Number 3</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js","title":"Test | Subdir | Number 3"}'
-      />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay html file contents generated/pages/codepen.7ed970de35c20e44b8e4c467d83ddab0eb8348306c88aa343c4df3e9264540a2.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/pages/codepen.7ed970de35c20e44b8e4c467d83ddab0eb8348306c88aa343c4df3e9264540a2.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Number 1</title>
@@ -1691,11 +1603,107 @@ exports['generate-examples-index snapshots okay html file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/pages/codepen.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Subdir | Number 4</title>
+  </head>
+  <body>
+    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
+      <input
+        type="hidden"
+        name="data"
+        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Number 4</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js","title":"Test | Subdir | Number 4"}'
+      />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
+    </form>
 
-exports['generate-examples-index snapshots okay html file contents generated/pages/jsfiddle.07dde432d65aac1c6ed28baee30fbf677b6fc178ded3709cbfed0e66e749a2fb.html'] = `
-<html>
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/pages/codepen.38d8429ea43b423f1962b63496146c9de2ace96bc48d5d6e9563370e3df91864.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Confirm</title>
+  </head>
+  <body>
+    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
+      <input
+        type="hidden"
+        name="data"
+        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Confirm</div>\\n","js":"Confirm(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js","title":"Test | Confirm"}'
+      />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/pages/codepen.57b93d087ed9a4e8c088c143e80af3520be2f7c215fd2c3f50bbebd3fb27265d.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Subdir | Number 3</title>
+  </head>
+  <body>
+    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
+      <input
+        type="hidden"
+        name="data"
+        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Number 3</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js","title":"Test | Subdir | Number 3"}'
+      />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/pages/codepen.1481a4d604def5bfc7db037889136e19237b47eba21e16222089a2819d482e28.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Alert</title>
+  </head>
+  <body>
+    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
+      <input
+        type="hidden"
+        name="data"
+        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Alert</div>\\n","js":"alert(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js","title":"Test | Alert"}'
+      />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/pages/jsfiddle.07dde432d65aac1c6ed28baee30fbf677b6fc178ded3709cbfed0e66e749a2fb.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Number 2</title>
@@ -1735,187 +1743,11 @@ exports['generate-examples-index snapshots okay html file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots okay html file contents generated/pages/jsfiddle.1481a4d604def5bfc7db037889136e19237b47eba21e16222089a2819d482e28.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Alert</title>
-  </head>
-  <body>
-    <form
-      id="form"
-      action="https://jsfiddle.net/api/post/library/pure/"
-      method="post"
-      target="_self"
-    >
-      <input type="hidden" name="css" value="" />
-      <input
-        type="hidden"
-        name="html"
-        value='<div id="test-element">Alert</div>
-'
-      />
-      <input
-        type="hidden"
-        name="js"
-        value='alert("This is just a test.");
-'
-      />
-      <input
-        type="hidden"
-        name="resources"
-        value="https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js"
-      />
-      <input type="hidden" name="title" value="Test | Alert" />
-      <input type="hidden" name="wrap" value="b" />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay html file contents generated/pages/jsfiddle.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Subdir | Number 4</title>
-  </head>
-  <body>
-    <form
-      id="form"
-      action="https://jsfiddle.net/api/post/library/pure/"
-      method="post"
-      target="_self"
-    >
-      <input type="hidden" name="css" value="" />
-      <input
-        type="hidden"
-        name="html"
-        value='<div id="test-element">Number 4</div>
-'
-      />
-      <input
-        type="hidden"
-        name="js"
-        value='console.log("This is just a test.");
-'
-      />
-      <input
-        type="hidden"
-        name="resources"
-        value="https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js"
-      />
-      <input type="hidden" name="title" value="Test | Subdir | Number 4" />
-      <input type="hidden" name="wrap" value="b" />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay html file contents generated/pages/jsfiddle.38d8429ea43b423f1962b63496146c9de2ace96bc48d5d6e9563370e3df91864.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Confirm</title>
-  </head>
-  <body>
-    <form
-      id="form"
-      action="https://jsfiddle.net/api/post/library/pure/"
-      method="post"
-      target="_self"
-    >
-      <input type="hidden" name="css" value="" />
-      <input
-        type="hidden"
-        name="html"
-        value='<div id="test-element">Confirm</div>
-'
-      />
-      <input
-        type="hidden"
-        name="js"
-        value='Confirm("This is just a test.");
-'
-      />
-      <input
-        type="hidden"
-        name="resources"
-        value="https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js"
-      />
-      <input type="hidden" name="title" value="Test | Confirm" />
-      <input type="hidden" name="wrap" value="b" />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay html file contents generated/pages/jsfiddle.57b93d087ed9a4e8c088c143e80af3520be2f7c215fd2c3f50bbebd3fb27265d.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Subdir | Number 3</title>
-  </head>
-  <body>
-    <form
-      id="form"
-      action="https://jsfiddle.net/api/post/library/pure/"
-      method="post"
-      target="_self"
-    >
-      <input type="hidden" name="css" value="" />
-      <input
-        type="hidden"
-        name="html"
-        value='<div id="test-element">Number 3</div>
-'
-      />
-      <input
-        type="hidden"
-        name="js"
-        value='console.log("This is just a test.");
-'
-      />
-      <input
-        type="hidden"
-        name="resources"
-        value="https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js"
-      />
-      <input type="hidden" name="title" value="Test | Subdir | Number 3" />
-      <input type="hidden" name="wrap" value="b" />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay html file contents generated/pages/jsfiddle.7ed970de35c20e44b8e4c467d83ddab0eb8348306c88aa343c4df3e9264540a2.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/pages/jsfiddle.7ed970de35c20e44b8e4c467d83ddab0eb8348306c88aa343c4df3e9264540a2.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Number 1</title>
@@ -1955,10 +1787,187 @@ exports['generate-examples-index snapshots okay html file contents generated/pag
     </script>
   </body>
 </html>
+"
+`;
 
-`
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/pages/jsfiddle.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Subdir | Number 4</title>
+  </head>
+  <body>
+    <form
+      id="form"
+      action="https://jsfiddle.net/api/post/library/pure/"
+      method="post"
+      target="_self"
+    >
+      <input type="hidden" name="css" value="" />
+      <input
+        type="hidden"
+        name="html"
+        value='<div id="test-element">Number 4</div>
+'
+      />
+      <input
+        type="hidden"
+        name="js"
+        value='console.log("This is just a test.");
+'
+      />
+      <input
+        type="hidden"
+        name="resources"
+        value="https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js"
+      />
+      <input type="hidden" name="title" value="Test | Subdir | Number 4" />
+      <input type="hidden" name="wrap" value="b" />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
+    </form>
 
-exports['generate-examples-index snapshots okay md directory structure 1'] = [
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/pages/jsfiddle.38d8429ea43b423f1962b63496146c9de2ace96bc48d5d6e9563370e3df91864.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Confirm</title>
+  </head>
+  <body>
+    <form
+      id="form"
+      action="https://jsfiddle.net/api/post/library/pure/"
+      method="post"
+      target="_self"
+    >
+      <input type="hidden" name="css" value="" />
+      <input
+        type="hidden"
+        name="html"
+        value='<div id="test-element">Confirm</div>
+'
+      />
+      <input
+        type="hidden"
+        name="js"
+        value='Confirm("This is just a test.");
+'
+      />
+      <input
+        type="hidden"
+        name="resources"
+        value="https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js"
+      />
+      <input type="hidden" name="title" value="Test | Confirm" />
+      <input type="hidden" name="wrap" value="b" />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/pages/jsfiddle.57b93d087ed9a4e8c088c143e80af3520be2f7c215fd2c3f50bbebd3fb27265d.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Subdir | Number 3</title>
+  </head>
+  <body>
+    <form
+      id="form"
+      action="https://jsfiddle.net/api/post/library/pure/"
+      method="post"
+      target="_self"
+    >
+      <input type="hidden" name="css" value="" />
+      <input
+        type="hidden"
+        name="html"
+        value='<div id="test-element">Number 3</div>
+'
+      />
+      <input
+        type="hidden"
+        name="js"
+        value='console.log("This is just a test.");
+'
+      />
+      <input
+        type="hidden"
+        name="resources"
+        value="https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js"
+      />
+      <input type="hidden" name="title" value="Test | Subdir | Number 3" />
+      <input type="hidden" name="wrap" value="b" />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay html > file contents > generated/pages/jsfiddle.1481a4d604def5bfc7db037889136e19237b47eba21e16222089a2819d482e28.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Alert</title>
+  </head>
+  <body>
+    <form
+      id="form"
+      action="https://jsfiddle.net/api/post/library/pure/"
+      method="post"
+      target="_self"
+    >
+      <input type="hidden" name="css" value="" />
+      <input
+        type="hidden"
+        name="html"
+        value='<div id="test-element">Alert</div>
+'
+      />
+      <input
+        type="hidden"
+        name="js"
+        value='alert("This is just a test.");
+'
+      />
+      <input
+        type="hidden"
+        name="resources"
+        value="https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js"
+      />
+      <input type="hidden" name="title" value="Test | Alert" />
+      <input type="hidden" name="wrap" value="b" />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay md > directory structure 1`] = `
+Array [
   "generated/assets/screenshot.07dde432d65aac1c6ed28baee30fbf677b6fc178ded3709cbfed0e66e749a2fb.png",
   "generated/assets/screenshot.1481a4d604def5bfc7db037889136e19237b47eba21e16222089a2819d482e28.png",
   "generated/assets/screenshot.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.png",
@@ -1979,19 +1988,20 @@ exports['generate-examples-index snapshots okay md directory structure 1'] = [
   "generated/pages/jsfiddle.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.html",
   "generated/pages/jsfiddle.38d8429ea43b423f1962b63496146c9de2ace96bc48d5d6e9563370e3df91864.html",
   "generated/pages/jsfiddle.57b93d087ed9a4e8c088c143e80af3520be2f7c215fd2c3f50bbebd3fb27265d.html",
-  "generated/pages/jsfiddle.7ed970de35c20e44b8e4c467d83ddab0eb8348306c88aa343c4df3e9264540a2.html"
+  "generated/pages/jsfiddle.7ed970de35c20e44b8e4c467d83ddab0eb8348306c88aa343c4df3e9264540a2.html",
 ]
+`;
 
-exports['generate-examples-index snapshots okay md file contents generated/index/README.md'] = `
-# Examples
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/index/README.md 1`] = `
+"# Examples
 
 - [Test](./test.md)
 - [Subdir](./test.subdir.md)
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots okay md file contents generated/index/test.md'] = `
-# Test
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/index/test.md 1`] = `
+"# Test
 
 ## Alert
 
@@ -2016,11 +2026,11 @@ exports['generate-examples-index snapshots okay md file contents generated/index
 [![Number 2](./../assets/screenshot.07dde432d65aac1c6ed28baee30fbf677b6fc178ded3709cbfed0e66e749a2fb.png)](https://visjs.github.io/vis-test/examples/example-2.html)
 
 [Open](https://visjs.github.io/vis-test/examples/example-2.html) | [JSFiddle](https://visjs.github.io/vis-test/public/examples/pages/jsfiddle.07dde432d65aac1c6ed28baee30fbf677b6fc178ded3709cbfed0e66e749a2fb.html) | [CodePen](https://visjs.github.io/vis-test/public/examples/pages/codepen.07dde432d65aac1c6ed28baee30fbf677b6fc178ded3709cbfed0e66e749a2fb.html)
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots okay md file contents generated/index/test.subdir.md'] = `
-# Subdir
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/index/test.subdir.md 1`] = `
+"# Subdir
 
 ## Number 3
 
@@ -2033,11 +2043,11 @@ exports['generate-examples-index snapshots okay md file contents generated/index
 [![Number 4](./../assets/screenshot.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.png)](https://visjs.github.io/vis-test/examples/subdir/example-4.html)
 
 [Open](https://visjs.github.io/vis-test/examples/subdir/example-4.html) | [JSFiddle](https://visjs.github.io/vis-test/public/examples/pages/jsfiddle.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.html) | [CodePen](https://visjs.github.io/vis-test/public/examples/pages/codepen.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.html)
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots okay md file contents generated/pages/codepen.07dde432d65aac1c6ed28baee30fbf677b6fc178ded3709cbfed0e66e749a2fb.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/pages/codepen.07dde432d65aac1c6ed28baee30fbf677b6fc178ded3709cbfed0e66e749a2fb.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Number 2</title>
@@ -2057,107 +2067,11 @@ exports['generate-examples-index snapshots okay md file contents generated/pages
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots okay md file contents generated/pages/codepen.1481a4d604def5bfc7db037889136e19237b47eba21e16222089a2819d482e28.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Alert</title>
-  </head>
-  <body>
-    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
-      <input
-        type="hidden"
-        name="data"
-        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Alert</div>\\n","js":"alert(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js","title":"Test | Alert"}'
-      />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay md file contents generated/pages/codepen.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Subdir | Number 4</title>
-  </head>
-  <body>
-    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
-      <input
-        type="hidden"
-        name="data"
-        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Number 4</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js","title":"Test | Subdir | Number 4"}'
-      />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay md file contents generated/pages/codepen.38d8429ea43b423f1962b63496146c9de2ace96bc48d5d6e9563370e3df91864.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Confirm</title>
-  </head>
-  <body>
-    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
-      <input
-        type="hidden"
-        name="data"
-        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Confirm</div>\\n","js":"Confirm(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js","title":"Test | Confirm"}'
-      />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay md file contents generated/pages/codepen.57b93d087ed9a4e8c088c143e80af3520be2f7c215fd2c3f50bbebd3fb27265d.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Subdir | Number 3</title>
-  </head>
-  <body>
-    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
-      <input
-        type="hidden"
-        name="data"
-        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Number 3</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js","title":"Test | Subdir | Number 3"}'
-      />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay md file contents generated/pages/codepen.7ed970de35c20e44b8e4c467d83ddab0eb8348306c88aa343c4df3e9264540a2.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/pages/codepen.7ed970de35c20e44b8e4c467d83ddab0eb8348306c88aa343c4df3e9264540a2.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Number 1</title>
@@ -2177,11 +2091,107 @@ exports['generate-examples-index snapshots okay md file contents generated/pages
     </script>
   </body>
 </html>
+"
+`;
 
-`
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/pages/codepen.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Subdir | Number 4</title>
+  </head>
+  <body>
+    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
+      <input
+        type="hidden"
+        name="data"
+        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Number 4</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js","title":"Test | Subdir | Number 4"}'
+      />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
+    </form>
 
-exports['generate-examples-index snapshots okay md file contents generated/pages/jsfiddle.07dde432d65aac1c6ed28baee30fbf677b6fc178ded3709cbfed0e66e749a2fb.html'] = `
-<html>
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/pages/codepen.38d8429ea43b423f1962b63496146c9de2ace96bc48d5d6e9563370e3df91864.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Confirm</title>
+  </head>
+  <body>
+    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
+      <input
+        type="hidden"
+        name="data"
+        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Confirm</div>\\n","js":"Confirm(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js","title":"Test | Confirm"}'
+      />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/pages/codepen.57b93d087ed9a4e8c088c143e80af3520be2f7c215fd2c3f50bbebd3fb27265d.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Subdir | Number 3</title>
+  </head>
+  <body>
+    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
+      <input
+        type="hidden"
+        name="data"
+        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Number 3</div>\\n","js":"console.log(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js","title":"Test | Subdir | Number 3"}'
+      />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/pages/codepen.1481a4d604def5bfc7db037889136e19237b47eba21e16222089a2819d482e28.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Alert</title>
+  </head>
+  <body>
+    <form id="form" action="https://codepen.io/pen/define" method="post" target="_self">
+      <input
+        type="hidden"
+        name="data"
+        value='{"css":"","css_external":"","html":"<div id=\\"test-element\\">Alert</div>\\n","js":"alert(\\"This is just a test.\\");\\n","js_external":"https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js","title":"Test | Alert"}'
+      />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open CodePen</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/pages/jsfiddle.07dde432d65aac1c6ed28baee30fbf677b6fc178ded3709cbfed0e66e749a2fb.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Number 2</title>
@@ -2221,187 +2231,11 @@ exports['generate-examples-index snapshots okay md file contents generated/pages
     </script>
   </body>
 </html>
+"
+`;
 
-`
-
-exports['generate-examples-index snapshots okay md file contents generated/pages/jsfiddle.1481a4d604def5bfc7db037889136e19237b47eba21e16222089a2819d482e28.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Alert</title>
-  </head>
-  <body>
-    <form
-      id="form"
-      action="https://jsfiddle.net/api/post/library/pure/"
-      method="post"
-      target="_self"
-    >
-      <input type="hidden" name="css" value="" />
-      <input
-        type="hidden"
-        name="html"
-        value='<div id="test-element">Alert</div>
-'
-      />
-      <input
-        type="hidden"
-        name="js"
-        value='alert("This is just a test.");
-'
-      />
-      <input
-        type="hidden"
-        name="resources"
-        value="https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js"
-      />
-      <input type="hidden" name="title" value="Test | Alert" />
-      <input type="hidden" name="wrap" value="b" />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay md file contents generated/pages/jsfiddle.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Subdir | Number 4</title>
-  </head>
-  <body>
-    <form
-      id="form"
-      action="https://jsfiddle.net/api/post/library/pure/"
-      method="post"
-      target="_self"
-    >
-      <input type="hidden" name="css" value="" />
-      <input
-        type="hidden"
-        name="html"
-        value='<div id="test-element">Number 4</div>
-'
-      />
-      <input
-        type="hidden"
-        name="js"
-        value='console.log("This is just a test.");
-'
-      />
-      <input
-        type="hidden"
-        name="resources"
-        value="https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js"
-      />
-      <input type="hidden" name="title" value="Test | Subdir | Number 4" />
-      <input type="hidden" name="wrap" value="b" />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay md file contents generated/pages/jsfiddle.38d8429ea43b423f1962b63496146c9de2ace96bc48d5d6e9563370e3df91864.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Confirm</title>
-  </head>
-  <body>
-    <form
-      id="form"
-      action="https://jsfiddle.net/api/post/library/pure/"
-      method="post"
-      target="_self"
-    >
-      <input type="hidden" name="css" value="" />
-      <input
-        type="hidden"
-        name="html"
-        value='<div id="test-element">Confirm</div>
-'
-      />
-      <input
-        type="hidden"
-        name="js"
-        value='Confirm("This is just a test.");
-'
-      />
-      <input
-        type="hidden"
-        name="resources"
-        value="https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js"
-      />
-      <input type="hidden" name="title" value="Test | Confirm" />
-      <input type="hidden" name="wrap" value="b" />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay md file contents generated/pages/jsfiddle.57b93d087ed9a4e8c088c143e80af3520be2f7c215fd2c3f50bbebd3fb27265d.html'] = `
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Test | Subdir | Number 3</title>
-  </head>
-  <body>
-    <form
-      id="form"
-      action="https://jsfiddle.net/api/post/library/pure/"
-      method="post"
-      target="_self"
-    >
-      <input type="hidden" name="css" value="" />
-      <input
-        type="hidden"
-        name="html"
-        value='<div id="test-element">Number 3</div>
-'
-      />
-      <input
-        type="hidden"
-        name="js"
-        value='console.log("This is just a test.");
-'
-      />
-      <input
-        type="hidden"
-        name="resources"
-        value="https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js"
-      />
-      <input type="hidden" name="title" value="Test | Subdir | Number 3" />
-      <input type="hidden" name="wrap" value="b" />
-      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
-    </form>
-
-    <script type="text/javascript">
-      document.getElementById("open").click();
-    </script>
-  </body>
-</html>
-
-`
-
-exports['generate-examples-index snapshots okay md file contents generated/pages/jsfiddle.7ed970de35c20e44b8e4c467d83ddab0eb8348306c88aa343c4df3e9264540a2.html'] = `
-<html>
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/pages/jsfiddle.7ed970de35c20e44b8e4c467d83ddab0eb8348306c88aa343c4df3e9264540a2.html 1`] = `
+"<html>
   <head>
     <meta charset="utf-8" />
     <title>Test | Number 1</title>
@@ -2441,5 +2275,181 @@ exports['generate-examples-index snapshots okay md file contents generated/pages
     </script>
   </body>
 </html>
+"
+`;
 
-`
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/pages/jsfiddle.22a213cba1e68d8bdaa120f11b921b4870946dd8d3dea29523f3808f0a6f9512.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Subdir | Number 4</title>
+  </head>
+  <body>
+    <form
+      id="form"
+      action="https://jsfiddle.net/api/post/library/pure/"
+      method="post"
+      target="_self"
+    >
+      <input type="hidden" name="css" value="" />
+      <input
+        type="hidden"
+        name="html"
+        value='<div id="test-element">Number 4</div>
+'
+      />
+      <input
+        type="hidden"
+        name="js"
+        value='console.log("This is just a test.");
+'
+      />
+      <input
+        type="hidden"
+        name="resources"
+        value="https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js"
+      />
+      <input type="hidden" name="title" value="Test | Subdir | Number 4" />
+      <input type="hidden" name="wrap" value="b" />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/pages/jsfiddle.38d8429ea43b423f1962b63496146c9de2ace96bc48d5d6e9563370e3df91864.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Confirm</title>
+  </head>
+  <body>
+    <form
+      id="form"
+      action="https://jsfiddle.net/api/post/library/pure/"
+      method="post"
+      target="_self"
+    >
+      <input type="hidden" name="css" value="" />
+      <input
+        type="hidden"
+        name="html"
+        value='<div id="test-element">Confirm</div>
+'
+      />
+      <input
+        type="hidden"
+        name="js"
+        value='Confirm("This is just a test.");
+'
+      />
+      <input
+        type="hidden"
+        name="resources"
+        value="https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js"
+      />
+      <input type="hidden" name="title" value="Test | Confirm" />
+      <input type="hidden" name="wrap" value="b" />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/pages/jsfiddle.57b93d087ed9a4e8c088c143e80af3520be2f7c215fd2c3f50bbebd3fb27265d.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Subdir | Number 3</title>
+  </head>
+  <body>
+    <form
+      id="form"
+      action="https://jsfiddle.net/api/post/library/pure/"
+      method="post"
+      target="_self"
+    >
+      <input type="hidden" name="css" value="" />
+      <input
+        type="hidden"
+        name="html"
+        value='<div id="test-element">Number 3</div>
+'
+      />
+      <input
+        type="hidden"
+        name="js"
+        value='console.log("This is just a test.");
+'
+      />
+      <input
+        type="hidden"
+        name="resources"
+        value="https://visjs.github.io/vis-test/test/generate-examples-index/examples/dist/test.min.js"
+      />
+      <input type="hidden" name="title" value="Test | Subdir | Number 3" />
+      <input type="hidden" name="wrap" value="b" />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
+
+exports[`generate-examples-index > snapshots > okay md > file contents > generated/pages/jsfiddle.1481a4d604def5bfc7db037889136e19237b47eba21e16222089a2819d482e28.html 1`] = `
+"<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test | Alert</title>
+  </head>
+  <body>
+    <form
+      id="form"
+      action="https://jsfiddle.net/api/post/library/pure/"
+      method="post"
+      target="_self"
+    >
+      <input type="hidden" name="css" value="" />
+      <input
+        type="hidden"
+        name="html"
+        value='<div id="test-element">Alert</div>
+'
+      />
+      <input
+        type="hidden"
+        name="js"
+        value='alert("This is just a test.");
+'
+      />
+      <input
+        type="hidden"
+        name="resources"
+        value="https://visjs.github.io/vis-test/test/generate-examples-index/dist/test.min.js"
+      />
+      <input type="hidden" name="title" value="Test | Alert" />
+      <input type="hidden" name="wrap" value="b" />
+      <button id="open" alt="JSFiddle" title="JSFiddle">Open JSFiddle</button>
+    </form>
+
+    <script type="text/javascript">
+      document.getElementById("open").click();
+    </script>
+  </body>
+</html>
+"
+`;
