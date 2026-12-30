@@ -42,6 +42,19 @@ export default defineConfig<OxlintConfig>({
     "eslint/no-empty": "error",
     "eslint/no-fallthrough": "error",
     "eslint/no-regex-spaces": "error",
+    "eslint/no-restricted-imports": [
+      "error",
+      {
+        paths: [
+          {
+            name: "vitest",
+            importNames: ["expect"],
+            message:
+              "Destructure `expect` from the test callback context instead of importing it from `vitest`. The context-bound form always attributes failures to the correct async test.",
+          },
+        ],
+      },
+    ],
     "eslint/no-useless-return": "error",
     "eslint/no-var": "error",
     "eslint/sort-imports": ["error", { ignoreDeclarationSort: true }],
@@ -60,7 +73,28 @@ export default defineConfig<OxlintConfig>({
     "unicorn/no-abusive-eslint-disable": "error",
     "unicorn/no-length-as-slice-end": "error",
     "unicorn/prefer-node-protocol": "error",
-    "vitest/consistent-test-it": "error",
-    "vitest/no-test-prefixes": "error",
   },
+  overrides: [
+    {
+      files: ["**/*.test.js", "**/*.test.ts", "!cypress/**/*"],
+      plugins: [
+        "eslint",
+        "import",
+        "oxc",
+        "oxc",
+        "typescript",
+        "unicorn",
+        "vitest",
+      ],
+      rules: {
+        "vitest/consistent-each-for": [
+          "error",
+          { describe: "for", it: "for", suite: "for", test: "for" },
+        ],
+        "vitest/consistent-test-it": "error",
+        "vitest/no-test-prefixes": "error",
+        "vitest/prefer-each": "error",
+      },
+    },
+  ],
 });
