@@ -53,21 +53,24 @@ function logStderr(textOrLines: unknown, message: string): never {
  *
  */
 function runNpmPack(): PackageInfo[] {
-  const tmpFile = fileSync().name;
+  const tmpFile = fileSync();
+  let stdout: string;
 
-  // There are issues with incomplete output when the stderr is read directly
-  // into Node. Saving it into tmp file using shell redirection and reading it
-  // from there doesn't exhibit those issues.
-  execSync(`${PACK_CMD.join(" ")} > ${tmpFile}`, {
-    encoding: "utf-8",
-    env: {
-      ...process.env,
-      LC_ALL: "C",
-      NODE_ENV: "production",
-    },
-  });
-
-  const stdout = readFileSync(tmpFile, "utf-8");
+  try {
+    // Keep the full output on disk. Pass the open descriptor so the shell
+    // doesn't have to reopen the file on Windows or parse its path.
+    execSync(PACK_CMD.join(" "), {
+      stdio: ["ignore", tmpFile.fd, "pipe"],
+      env: {
+        ...process.env,
+        LC_ALL: "C",
+        NODE_ENV: "production",
+      },
+    });
+    stdout = readFileSync(tmpFile.name, "utf-8");
+  } finally {
+    tmpFile.removeCallback();
+  }
 
   try {
     const npmPackData:
