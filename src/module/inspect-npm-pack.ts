@@ -1,9 +1,4 @@
 import { execSync } from "node:child_process";
-import { readFileSync } from "node:fs";
-
-import { fileSync, setGracefulCleanup } from "tmp";
-
-setGracefulCleanup();
 
 interface PackageInfo {
   id: string;
@@ -53,12 +48,7 @@ function logStderr(textOrLines: unknown, message: string): never {
  *
  */
 function runNpmPack(): PackageInfo[] {
-  const tmpFile = fileSync().name;
-
-  // There are issues with incomplete output when the stderr is read directly
-  // into Node. Saving it into tmp file using shell redirection and reading it
-  // from there doesn't exhibit those issues.
-  execSync(`${PACK_CMD.join(" ")} > ${tmpFile}`, {
+  const stdout = execSync(PACK_CMD.join(" "), {
     encoding: "utf-8",
     env: {
       ...process.env,
@@ -66,8 +56,6 @@ function runNpmPack(): PackageInfo[] {
       NODE_ENV: "production",
     },
   });
-
-  const stdout = readFileSync(tmpFile, "utf-8");
 
   try {
     const npmPackData:
